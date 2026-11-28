@@ -25,7 +25,7 @@
     max-width: 44ch; margin: 0 auto;
     font-size: clamp(14px, 2.1vw, 20px); line-height: 1.5;
     text-shadow: 0 0 14px rgba(255, 110, 165, .35);
-    text-wrap: balance;
+    text-wrap: balance; white-space: pre-line;
   }
   .rest { color: transparent; text-shadow: none; }
   .typed::after { content: "\258C"; position: absolute; color: #ff8fb8; animation: blink 1s steps(1) infinite; }
@@ -55,7 +55,7 @@
 'use strict';
 
 /* ============================ edit these ============================ */
-const MESSAGE   = 'Every flower in this bouquet is a moment I spent thinking about you.';
+const MESSAGE   = 'Happy anniversary\nA bouquet that wont wilt';   // \n starts a new line
 const SIGNATURE = 'made with love';
 const SEED      = 7;      // change for a different arrangement of flowers
 const SPIN      = 0.45;   // spin speed (radians per second)
